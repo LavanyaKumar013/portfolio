@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import emailjs from "@emailjs/browser";
+import { CgAlarm,CgAppleWatch } from "react-icons/cg";
 import "./Contact.css"
 
 function Contact() {
@@ -30,6 +31,9 @@ function Contact() {
   return (
     <section id="contact">
       <h2>Contact Me</h2>
+      <div className="alarm">
+       speed up<CgAlarm color="red" /></div>
+       {/* <CgAppleWatch/> */}
       <form ref={form} onSubmit={sendEmail} className="contact-form">
         <input type="text" name="user_name" placeholder="Your Name" required />
         <input type="email" name="user_email" placeholder="Your Email" required />

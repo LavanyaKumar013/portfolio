@@ -1,0 +1,33 @@
+.social-icons {
+  position: fixed;
+             /* Adjust to move icons up/down */
+  right: 20px;         /* Distance from right edge */
+  display: flex;
+  flex-direction: row;  /* Stack vertically */
+  gap: 1rem;
+  z-index: 3000;       /* Keep above all elements */
+}
+
+/* Common icon style */
+.icon {
+  /* font-size: 2rem; */
+  color: #fff;
+  background-color: #333;
+  border-radius: 8px;
+  padding: 0.5rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* Hover animations */
+.icon:hover {
+  transform: scale(1.2);
+}
+
+/* Brand colors */
+.github:hover {
+  background-color: #24292e; /* GitHub dark gray */
+}
+
+.linkedin:hover {
+  background-color: #0077b5; /* LinkedIn blue */
+}

@@ -1,35 +1,33 @@
 import "./App.css";
 import { DiPython, DiJava, DiHtml5, DiCss3, DiJavascript1 } from "react-icons/di";
-import { SiC } from "react-icons/si"; // C language icon
+import { SiC, SiAdobeindesign } from "react-icons/si"; // C language icon
+
 import Contact from "./components/Contact";
+import Empty from "./components/Empty";
+import Sidebar from "./components/Sidebar";
+import Social from "./components/Social";
+
 
 function App() {
   return (
     <div className="container">
-      {/* Navbar */}
-      <nav className="navbar">
-        <img src="kumar.jpg" alt="my img" className="logo-img" />
-        <ul className="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#resume">Resume</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+
+      <Sidebar />
+      <Social/>
+      
 
       {/* Hero Section */}
       <header className="hero">
-        
+        <img src="kumar.jpg" alt="my img" className="logo-img" />
         <h2>Hi, I'm Kumar 👋</h2>
-        <p>Aspiring Software Engineer | AI & ML Enthusiast | Web Developer</p>
+        <p>Aspiring Software Engineer | Web Developer | MERN stack | AI & ML Enthusiast </p>
       </header>
 
       {/* About */}
       <section id="about">
         <h2>About Me</h2>
-        <p>
-          I am a passionate Computer Science student with hands-on experience in
+        <p className="about">
+          I am a passionate Computer Science student with hands-on experience in html5,js,
           AI, ML, and Python. I enjoy solving problems, learning new technologies,
           and building impactful projects.
         </p>
@@ -45,6 +43,8 @@ function App() {
           <DiHtml5 title="HTML" className="skill-icon" />
           <DiCss3 title="CSS" className="skill-icon" />
           <DiJavascript1 title="JavaScript" className="skill-icon" />
+          {/* <SiAdobeindesign title="SiAdobeindesign" className="skill-icon"/> */}
+
         </div>
       </section>
 
@@ -55,7 +55,7 @@ function App() {
           <div className="project-card">
             <h3>AI & ML Internship Project</h3>
             <p>
-              Built ML models during NIELIT internship using Python for predictive analytics.
+             The_life- predecting the heart diseases 
             </p>
           </div>
           <div className="project-card">
@@ -67,6 +67,12 @@ function App() {
           <div className="project-card">
             <h3>Portfolio Website</h3>
             <p>
+
+              <a href="https://kumar-batchu-portfolio.vercel.app/" id="portfolio" target="_blank"><img
+                src="portfolio.jpg"
+                alt="Portfolio preview"
+                className="port" />
+              </a>
               Designed a responsive personal portfolio using React and CSS.
             </p>
           </div>
