@@ -1,0 +1,12 @@
+cd maven 
+cd bin
+./mvn -v
+cd ~
+vi .bash_profile
+M2_HOME="/OPT/MAVEN"
+M2="/OPT/MAVEN/BIN"
+JAVA_HOME="/users/lib/jvm/java-17-amazon-carretto.x86_64"
+PATH="$PATH":$HOME/bin:$JAVA_HOME:$M2_HOME:$M2
+export path
+
+echo $PATH
